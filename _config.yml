@@ -46,10 +46,14 @@ publication_category:
     title: 'Peer-Reviewed Journal Articles'
   books:
     title: 'Book Chapters'
+  under_review:
+    title: 'Manuscripts Under Review'
   working:
     title: 'Working Papers'
   reports:
-    title: 'Policy Reports'
+    title: 'Policy Commentaries and Reports'
+  creative:
+    title: 'Creative Outputs'
 
 # Site Settings
 teaser                   :
