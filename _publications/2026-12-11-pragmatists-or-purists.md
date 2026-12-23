@@ -1,5 +1,4 @@
 ---
----
 title: "Pragmatists or Purists? Policy Choices of the Climate Establishment"
 authors:
   - "Jessica Green"
